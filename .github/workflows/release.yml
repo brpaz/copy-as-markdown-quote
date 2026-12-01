@@ -63,7 +63,7 @@ jobs:
           WEB_EXT_CHANNEL: 'listed'
 
       - name: Upload release artifacts
-        uses: Roang-zero1/github-upload-release-artifacts-action@master
+        uses: Roang-zero1/github-upload-release-artifacts-action@87271b3f8dca9feb9e9d44381fddd2db7f09d6e1 # v3.0.0
         with:
           args: 'build-artifacts/'
         env:
